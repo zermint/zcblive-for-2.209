@@ -29,6 +29,8 @@ using namespace geode::prelude;
 #pragma comment(lib, "advapi32.lib")
 #pragma comment(lib, "kernel32.lib")
 #pragma comment(lib, "ntdll.lib")
+// newer Rust std uses WaitOnAddress/WakeByAddress* (futex) on Windows
+#pragma comment(lib, "synchronization.lib")
 #pragma comment(lib, "userenv.lib")
 #pragma comment(lib, "ws2_32.lib")
 #pragma comment(lib, "kernel32.lib")

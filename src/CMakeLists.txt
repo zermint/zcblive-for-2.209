@@ -17,7 +17,7 @@ add_library(zcblive_rust STATIC IMPORTED)
 
 # this is so bad
 set_target_properties(zcblive_rust PROPERTIES IMPORTED_LOCATION ${CMAKE_CURRENT_SOURCE_DIR}/live/target/release/zcblive.lib)
-target_link_libraries(${PROJECT_NAME} zcblive_rust)
+target_link_libraries(${PROJECT_NAME} zcblive_rust synchronization)
 
 if (NOT DEFINED ENV{GEODE_SDK})
     message(FATAL_ERROR "Unable to find Geode SDK! Please define GEODE_SDK environment variable to point to Geode")
