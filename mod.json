@@ -1,0 +1,16 @@
+{
+  "geode": "6.0.0",
+  "gd": {
+    "win": "2.2091"
+  },
+  "version": "v1.2.2",
+  "id": "zeozeozeo.zcblive",
+  "name": "ZCB Live",
+  "developer": "zeozeozeo",
+  "description": "A next-generation Geometry Dash clickbot",
+  "issues": {
+    "info": "Report any bugs/suggestions in the Discord server.",
+    "url": "https://discord.gg/BRVVVzxESu"
+  },
+  "tags": ["music", "utility", "cheat"]
+}
