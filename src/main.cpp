@@ -94,7 +94,7 @@ inline double getTime() {
     return playLayer ? playLayer->m_currentTime : 0.0;
 }
 
-void handleAction(int button, bool player1, bool push, PlayLayer* playLayer) {
+void zcbHandleAction(int button, bool player1, bool push, PlayLayer* playLayer) {
     zcblive_on_action(static_cast<uint8_t>(button),
                       !player1 && playLayer &&
                           (playLayer->m_levelSettings->m_twoPlayerMode ||
@@ -118,7 +118,7 @@ class $modify(PlayerObject) {
 		zcblive_set_playlayer_time(getTime());
 
 		bool player1 = playLayer && this == playLayer->m_player1;
-		handleAction(static_cast<int>(button), player1, push, playLayer);
+		zcbHandleAction(static_cast<int>(button), player1, push, playLayer);
 	}
 
 	bool pushButton(PlayerButton button) {
@@ -157,7 +157,7 @@ class $modify(GJBaseGameLayer) {
 				&& !(player1 && playLayer->m_player1->m_isPlatformer)
 				&& !(!player1 && playLayer->m_player2->m_isPlatformer));
 		if (!is_invalid) {
-			handleAction(button, player1, push, playLayer);
+			zcbHandleAction(button, player1, push, playLayer);
 		}
 
 		GJBaseGameLayer::handleButton(push, button, player1);
